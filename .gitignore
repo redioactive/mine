@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# secrets — NEVER commit private keys
+.env
+.env.*
+!.env.example
+
+# compiled GPU binary (platform-specific, build locally)
+src/gpu_miner.exe
+src/gpu_miner
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+*.swp
+
